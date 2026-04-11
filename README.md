@@ -16,6 +16,7 @@ V toggle fly mode
 https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip <-- This link will have a .zip file
 
 How to access game folder:
+
 <img width="432" height="373" alt="image" src="https://github.com/user-attachments/assets/ff769855-35e1-49c5-a961-59f7d9078e8a" />
 
 
