@@ -3,7 +3,7 @@ https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-
 
 1. Download and extract it into Flipping Is Hard (NOT Flipping is Hard_Data), run the game once, wait a few minutes and when you see the title screen exit. (When you extract it, if it makes a folder that starts with BepInEx.Il2CPP.Win64 or something just take everything out of that folder and into the Flipping is Hard folder)
 
-2. Then go into BepInEx > Plugins > and make a new folder named Flipping Sppedrun Tools then put the .DLL file inside there. If the mod uploader includes a zip file most likely it will have the folder for you, please follow any extra instructions from the uploader (Such as where to extract it!)
+2. Then go into BepInEx > Plugins > and make a new folder named Flipping Speedrun Tools then put the .DLL file inside there. If the mod uploader includes a zip file most likely it will have the folder for you, please follow any extra instructions from the uploader (Such as where to extract it!)
 
 3. If you installed a mod already but want to update it just remove the old .DLL file, from the same folder you created (Or add the new zip file from the uploader)
 
