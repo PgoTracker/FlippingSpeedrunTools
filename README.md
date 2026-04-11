@@ -15,6 +15,9 @@ V toggle fly mode
 # If you already have mods installed/Have the correct version of BepInEx for this game, you can skip step 1
 https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip <-- This link will have a .zip file
 
+How to access game folder:
+<img width="745" height="855" alt="image" src="https://github.com/user-attachments/assets/5e6f4e2f-a8da-4177-ab98-f66948dff263" />
+
 Download and extract it into Flipping Is Hard (NOT Flipping is Hard_Data), run the game once, wait a few minutes and when you see the title screen exit. (When you extract it, if it makes a folder that starts with BepInEx.Il2CPP.Win64 or something just take everything out of that folder and into the Flipping is Hard folder)
 
 Then go into BepInEx > Plugins > and make a new folder named (Insert Mod name) then put the .DLL file inside there. If the mod uploader includes a zip file most likely it will have the folder for you, please follow any extra instructions from the uploader (Such as where to extract it!)
