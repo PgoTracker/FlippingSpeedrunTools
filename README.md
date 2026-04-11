@@ -1,3 +1,5 @@
+IMPORTANT: For runs submitted to speedrun.com you should either disable winhttp.dll in the Flipping is Hard folder by renaming it do "winhttp.dll.disabled" or rename FlippingSpeedrunTools.dll to "FlippingSpeedrunTools.dll.disabled" (Only if modded runs are allowed except for this one since it changes mechanics)
+
 # Current controls (Default):
 ```
 L enable tools (Must hold for 1 second on your current run to toggle)
@@ -12,7 +14,7 @@ V toggle fly mode
 
 
 # How to Install mods:
-# If you already have mods installed/Have the correct version of BepInEx for this game, you can skip step 1
+If you already have mods installed/Have the correct version of BepInEx for this game, you can skip step 1
 https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip <-- This link will have a .zip file
 
 How to access game folder:
