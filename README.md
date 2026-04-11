@@ -16,7 +16,8 @@ V toggle fly mode
 https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip <-- This link will have a .zip file
 
 How to access game folder:
-<img width="745" height="855" alt="image" src="https://github.com/user-attachments/assets/5e6f4e2f-a8da-4177-ab98-f66948dff263" />
+<img width="432" height="373" alt="image" src="https://github.com/user-attachments/assets/ff769855-35e1-49c5-a961-59f7d9078e8a" />
+
 
 Download and extract it into Flipping Is Hard (NOT Flipping is Hard_Data), run the game once, wait a few minutes and when you see the title screen exit. (When you extract it, if it makes a folder that starts with BepInEx.Il2CPP.Win64 or something just take everything out of that folder and into the Flipping is Hard folder)
 
