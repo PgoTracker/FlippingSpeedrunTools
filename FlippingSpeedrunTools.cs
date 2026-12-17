@@ -46,11 +46,29 @@ namespace com.plixtzlbit.flippingspeedruntools
 				catch {}
 			}
 		}
+        private UnityEngine.GameObject _host;
+
+        public override bool Unload()
+        {
+            if (_host != null)
+            {
+                _host.SetActive(false);
+                UnityEngine.Object.DestroyImmediate(_host);
+                _host = null;
+            }
+            HarmonyInstance?.UnpatchSelf();
+            PatchedMethods.Clear();
+            StoredAntiCheat.Clear();
+            ModsList.Clear();
+            HarmonyInstance = null;
+            return true;
+        }
+
         public override void Load()
         {
 			HarmonyInstance = new Harmony("com.plixtzlbit.flippingspeedruntools");
             ClassInjector.RegisterTypeInIl2Cpp<FlippingSpeedrunToolsBehaviour>();
-            GameObject Main = new GameObject("PBR-FlippingSpeedrunTools");
+            GameObject Main = _host = new GameObject("PBR-FlippingSpeedrunTools");
             Main.hideFlags = HideFlags.HideAndDontSave;
             UnityEngine.Object.DontDestroyOnLoad(Main);
             Main.AddComponent<FlippingSpeedrunToolsBehaviour>();
